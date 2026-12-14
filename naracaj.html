@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Нарачај online</title>
+  <link rel="stylesheet" href="picaerija.css">
+</head>
+<body>
+  <h1>Пицерија Моцарела</h1>
+  <hr>
+  <h4 class="info">Свежи пици од дрвена печка | Достава до врата секој ден од 08:00 до 22:00</h4>
+  <hr>
+
+  <h2 style="text-align: center;">Нарачај за достава</h2>
+    <form action="#" method="post">
+      <div class="pole">
+        <label for="ime">Име и презиме:</label>
+        <input type="text" id="ime" name="ime">
+      </div>
+
+      <div class="pole">
+        <label for="telefon">Телефон:</label>
+        <input type="tel" id="telefon" name="telefon">
+      </div>
+
+      <div class="pole">
+        <label for="adresa">Адреса за достава:</label>
+        <input type="text" id="adresa" name="adresa">
+      </div>
+
+      <div class="pole">
+        <label for="pica">Пица:</label>
+        <select id="pica" name="pica">
+          <option>Маргарита</option>
+          <option>Капричиоза</option>
+          <option>Вегетаријана</option>
+          <option>Пеперони</option>
+          <option>Четири сирења</option>
+        </select>
+      </div>
+
+      <div class="pole">
+        <label>Големина:</label>
+        <div class="radio">
+          <input type="radio" id="mala" name="golemina" value="mala">
+          <label for="mala">Мала (25 см)</label>
+        </div>
+        <div class="radio">
+          <input type="radio" id="sredna" name="golemina" value="sredna" checked>
+          <label for="sredna">Средна (32 см)</label>
+        </div>
+        <div class="radio">
+          <input type="radio" id="golema" name="golemina" value="golema">
+          <label for="golema">Голема (42 см)</label>
+        </div>
+      </div>
+
+      <div class="pole">
+        <label for="kolicina">Количина:</label>
+        <input type="number" id="kolicina" name="kolicina" min="1" max="10" value="1">
+      </div>
+
+      <div class="pole">
+        <label for="zabeleska">Забелешка:</label>
+        <textarea id="zabeleska" name="zabeleska" rows="4"></textarea>
+      </div>
+
+      <div>
+        <div style="width: 50%;">
+          <button type="submit">Нарачај</button>
+        </div>
+        <div style="width: 50%; justify-content: end;"> <a class="go-button" style="margin-top: 25px;" href="html-picerija.html">Врати се назад</a>
+        </div>
+      </div>
+      
+    </form>
+</body>
+</html>
