@@ -78,3 +78,6 @@
     border-radius: 8px;
     cursor: pointer;
   }
+html {
+  scroll-behavior: smooth;
+}
